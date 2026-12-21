@@ -20,8 +20,8 @@
     "temporal-polyfill": "^1.0.5"
   },
   "devDependencies": {
-    "typescript": "^7.0.2",
-    "vite": "^8.3.0",
-    "vite-plugin-solid": "^2.11.14"
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vite-plugin-solid": "^2.11.17"
   }
 }
